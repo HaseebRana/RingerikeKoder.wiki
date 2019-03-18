@@ -1,1 +1,0 @@
-![logo](https://scontent.fosl4-1.fna.fbcdn.net/v/t1.0-9/16386921_1367052693362726_6405242202653760998_n.png?_nc_cat=108&_nc_ht=scontent.fosl4-1.fna&oh=a0c8e5f9bfa7e3477be383050aae97d4&oe=5D077631)
