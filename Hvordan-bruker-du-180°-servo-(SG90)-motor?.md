@@ -41,4 +41,3 @@ Kodesnutter på Makecode (med simulator):
 
 
 
-
