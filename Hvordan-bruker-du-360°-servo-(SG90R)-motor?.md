@@ -4,10 +4,9 @@
 ***
 
  ###                                Hvordan en 360 servo funker?
-![fssfd](https://github.com/HaseebRana/RingerikeKoder/blob/master/bilder/hareVturtle.PNG)
-#### Illustrasjon av hvordan ulike verdier vil påvirke en servomotor
-Speed = Fart,\
-Degrees = Vinkel
+![eksempel](https://github.com/HaseebRana/RingerikeKoder/blob/master/bilder/hareVturtle.png)
+#### Illustrasjon av hvordan ulike verdier vil påvirke en 360 servomotor.
+
 ***
 
 En 360 servo kan rotere med eller mot klokken.\
