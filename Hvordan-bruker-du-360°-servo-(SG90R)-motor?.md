@@ -35,4 +35,6 @@ For å laste ned kode fil -> Høyre klikk -> velg "lagre lenk som" -> lagre som 
 
 ![#2](https://github.com/HaseebRana/RingerikeKoder/blob/master/bilder/%235%20akselerasjon%20(360).PNG)
 ***
-
+Kodesnutter på Makecode (med simulator):
+1. https://makecode.microbit.org/_Uj6RmuKCAFVD
+1. https://makecode.microbit.org/_dy5b7P2DLcUb
