@@ -12,7 +12,9 @@ Rotasjonsverdien på en servo kan man sette basert på skalaverdiene fra 0 til 1
 
 ### Kodesnutter til 180° servo:
 
-1. [Sett vinkel (180)](https://github.com/HaseebRana/RingerikeKoder/blob/master/kodesnutter/microbit-1-sett-vinkel-180.hex)
+For å laste ned kode fil -> Høyre klikk -> velg "lagre lenk som" -> lagre som .hex format
+
+1. [Sett vinkel (180)](https://github.com/HaseebRana/RingerikeKoder/blob/master/kodesnutter/microbit-1-sett-vinkel-180.hex) 
 
  ![#1](https://github.com/HaseebRana/RingerikeKoder/blob/master/bilder/%231%20sett%20vinkel%20(180).png)
 ***
