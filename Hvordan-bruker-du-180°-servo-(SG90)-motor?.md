@@ -1,4 +1,4 @@
-## 180° servo motor:      ![180-motor](https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png) 
+# 180° servo motor: ![180-motor](https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png) 
 
 ***
 
