@@ -17,6 +17,6 @@ Velkommen til RingerikeKoder wiki! Wiki'en er laget av [Haseeb Rana](https://www
 
 ***
 ### Wiki:
-* hvordan en 180° (SG90) servo fungerer: http://bit.ly/KKRS180
+* [Hvordan en 180° (SG90) servo fungerer?](http://bit.ly/KKRS180) 
 
-* hvordan en 360° (SG90R) servo fungerer: http://bit.ly/KKRS360
+* [Hvordan en 360° (SG90R) servo fungerer?](http://bit.ly/KKRS360)
