@@ -31,6 +31,14 @@ For å laste ned kode fil -> Høyre klikk -> velg "lagre lenk som" -> lagre som 
 ***
 
 
+Kodesnutter på Makecode (med simulator):
+
+1. https://makecode.microbit.org/_hR7b4v9gMEKz
+
+1. https://makecode.microbit.org/_iqhibLa1JFu7
+
+1. https://makecode.microbit.org/_78k0zV2mbLfi
+
 
 
 
