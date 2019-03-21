@@ -24,7 +24,7 @@ En grei regel å huske på er: jo nærmere verdien er til 90 jo tregere vil serv
 
 ### Kodesnutter til 360° servo:
 
-For å laste ned kode fil -> Høyre klikk -> velg "lagre lenk som" -> lagre som .hex format
+For å laste ned kode fil -> Høyre klikk på lenker -> velg "lagre lenke som" -> lagre som .hex fil format.
 
 1. [Sett hastighet (360)](https://github.com/HaseebRana/RingerikeKoder/blob/master/kodesnutter/microbit-4-sett-hastighet-360.hex) 
 
